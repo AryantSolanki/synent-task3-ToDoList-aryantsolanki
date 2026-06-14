@@ -61,42 +61,6 @@ taskflow-todo-dashboard/
 └── README.md
 ```
 
-## 📸 Screenshots
-
-Add screenshots of your project here.
-
-## 🔧 Installation
-
-1. Clone the repository
-
-```bash
-git clone https://github.com/yourusername/taskflow-todo-dashboard.git
-```
-
-2. Open the project folder
-
-```bash
-cd taskflow-todo-dashboard
-```
-
-3. Open `index.html` in your browser
-
-## 🌐 Live Demo
-
-Add your deployed website link here:
-
-```text
-https://your-live-demo-link.com
-```
-
-## 📈 Future Improvements
-
-* Drag and drop task sorting
-* User authentication
-* Cloud database integration
-* Team collaboration features
-* Task reminders and notifications
-
 ## 👨‍💻 Author
 
 Aryant Solanki
